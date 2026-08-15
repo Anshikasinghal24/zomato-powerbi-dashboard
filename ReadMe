@@ -1,0 +1,85 @@
+# 🍽️ Zomato Price, Cuisine & Restaurant Analysis Dashboard
+
+## 📌 Project Overview
+
+This project presents a 4-page interactive Power BI dashboard developed using Zomato restaurant data.
+
+The dashboard provides insights into restaurant pricing, ratings, cuisines, online delivery, Indian cities, and restaurant-level performance.
+
+## 🎯 Objectives
+
+- Analyze restaurant distribution across different price ranges
+- Compare average ratings across price categories
+- Analyze price and value scores
+- Identify the most popular cuisines
+- Analyze restaurant trends across Indian cities
+- Study online delivery availability
+- Analyze restaurant-level performance
+- Generate meaningful business insights using data visualization
+
+## 📊 Dashboard Pages
+
+### 1. Price & Value Analysis
+
+This page analyzes:
+
+- Average Rating by Price Range
+- Restaurant Distribution by Price Range
+- Value Score by Price Category
+- City-wise Price Range Analysis
+- Online Delivery by Price Range
+
+### 2. Cuisine Type Analysis & Popularity
+
+This page analyzes:
+
+- Cuisine Popularity
+- Top 20 Most Popular Cuisines
+- Average Cost and Rating
+- Cuisine-wise performance
+- Indian Cuisine Deep Dive
+
+### 3. Indian Cities – Deep Dive
+
+This page provides detailed analysis of restaurants across Indian cities, including:
+
+- City-wise restaurant distribution
+- Ratings
+- Pricing
+- Restaurant performance
+- Other city-level insights
+
+### 4. Restaurant Analysis
+
+This page focuses on restaurant-level performance and helps identify trends based on:
+
+- Ratings
+- Pricing
+- Popularity
+- Restaurant performance metrics
+
+## 🛠️ Tools & Technologies
+
+- Microsoft Power BI
+- Data Analysis
+- Data Visualization
+- Dashboard Development
+- Microsoft Excel
+
+## 🔍 Key Insights
+
+- Moderate-priced restaurants provide strong value for money.
+- Luxury restaurants have higher average costs.
+- Budget restaurants show high online delivery availability.
+- North Indian and Chinese cuisines are among the most popular.
+- Restaurant distribution varies significantly across Indian cities.
+- Higher prices do not always result in better ratings.
+
+## 📁 Project Files
+
+- `Zomato_PowerBI_Dashboard.pbix` – Power BI dashboard file
+- `screenshots/` – Dashboard screenshots
+
+## 👩‍💻 Author
+
+Anshika Singhal
